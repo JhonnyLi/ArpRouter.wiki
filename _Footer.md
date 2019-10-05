@@ -1,0 +1,1 @@
+![GitHub All Releases](https://img.shields.io/github/downloads/jhonnyli/arprouter/total?style=social)
