@@ -1,4 +1,4 @@
-## References
+## Documentation
 [ARP Wikipedia page (sv)](https://sv.wikipedia.org/wiki/Address_Resolution_Protocol)
 
 [ARP Wikipedia page (en)](https://en.wikipedia.org/wiki/Address_Resolution_Protocol)
